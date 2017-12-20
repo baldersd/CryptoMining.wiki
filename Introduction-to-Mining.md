@@ -22,6 +22,7 @@ https://github.com/baldersd/CryptoMining
 <p>(Required to set via a startup script though as settings seem to always get lost on reboot -- I'm looking at how to deal with that better)</p>
 <p>NVIDIA-SMI 387.34 | Driver Version: 387.34</p>
 
-Next > [ Recent updates ](https://github.com/baldersd/CryptoMining/wiki/Recent-Updates)
-< Prev [ Home ] (https://github.com/baldersd/CryptoMining/wiki)
+**Next** > [ Recent updates ](https://github.com/baldersd/CryptoMining/wiki/Recent-Updates)
+
+< **Prev** [ Home ] (https://github.com/baldersd/CryptoMining/wiki)
 
