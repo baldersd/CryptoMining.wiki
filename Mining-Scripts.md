@@ -35,21 +35,7 @@ Also if anyone can see a better way of doing this or can see opportunities to im
   <li>If miner program crashes restart it.</li>
   </ul>
   <p>Be sure to change the path to your download folder location.</p>
-<h2>Over-clocking</h2>
-<ul>
-  <li><a href="https://github.com/baldersd/CryptoMining/blob/master/Miner%20Scripts/overclock.sh" target="_new">overclock.sh</a></li>
-  <p>You will need to edit this file a whole heap of times to find your optimal O/C settings.</p>
-  <pre>--Be prepared to spend some hours on this--</pre>
-  <p><strong>This is my O/C balance for the three different cards in my 1st rig I setup.<br/><br/>Mining ZCASH (ZEC) with these settings on average I get:<br/>
-    -- 560 Sol/s GPU0 (1080)<br/>
-    -- 180 Sol/s GPU1 & 3 (1050TI)<br/>
-    -- 300 Sol/s GPU2 & 4 (1060)<br/><br/>
-    +1500Sol/s total across the 5 cards.
-    </strong></p>
-  
-</ul>
-<img src="https://github.com/baldersd/CryptoMining/raw/master/Miner%20Scripts/ewbfzecrig1.png">
-<img src="https://github.com/baldersd/CryptoMining/raw/master/Miner%20Scripts/nvidiasettings.png">
+
 <h2>Using TMUX</h2>
 1. Have a look at the <a href="https://github.com/baldersd/CryptoMining/blob/master/Miner%20Scripts/startmining.sh" target="_new">startmining.sh</a> file as it will explain how the session works. You can also check out the <a href="https://linux.die.net/man/1/tmux" target="_new">man pages</a> for tmux.<br/>
 2. Once TMUX is started and the miner app started within - you will not see anything on screen yet (as it runs in background).<br/>
