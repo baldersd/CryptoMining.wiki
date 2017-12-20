@@ -20,18 +20,18 @@ add-apt-repository -y "ppa:graphics-drivers/ppa"
 After running this (may need to reboot) you should see the latest driver is detected in the DRIVERS applet.
 Should look something like this screenshot:
 </p>
-<img src="drivers.PNG"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/drivers.PNG"/>
 <p>Switch to this one, hit "APPLY CHANGES" and reboot again.</p>
 <pre>
 To install a specific version this should also work "sudo apt-get install nvidia-384" (untested)
 </pre>
 <h2>Step 2. Open NVIDIA-SETTINGS applet and review</h2>
-<img src="SXWSCI~J.PNG"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/SXWSCI~J.PNG"/>
 <pre>
 You want to make sure all your cards are detected this will show quickly. 
 Alternatively run "nvidia-smi" from shell.
 </pre>
-<img src="nvidiasettings.png"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/nvidiasettings.png"/>
 <strong>MAKE A NOTE OF EACH GPU(X) ASSIGNMENT.</strong>
 <p>You need these #'s for your overclock file.</p>
 <p><i>Please Note -- the GPU numbering here isn't necessarily in the same ordering as what the miner program sets.</i></p>
@@ -117,9 +117,9 @@ sudo apt-get install cuda
 <p>Also note <i>ClockOffset[2]</i> + <i>TransferRateOffset[2]</i> -- the <i>[2]</i> bit --- this is the 'POWERMIZER' performance mode the card is highest capable of which you should be able to see in "nvidia-smi" or more easily in the NVIDIA-SETTINGS applet.</p>
 
 <p>Example of a GPU as seen/set via the GUI instead</p>
-<img src="SX2TJE~T.PNG"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/SX2TJE~T.PNG"/>
 
-<img src="SXCT56~8.PNG"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/SXCT56~8.PNG"/>
 
 <h2>Step 6. Setup Mining software and connect to a pool</h2>
 <p>There are quite a few miner programs out there for all the different algos that have surfaced - as I prefer to mine ZEC here is a quick quide to EWBF miner but most mining pools will give you all you need to know to configure the other miner programs.</p>
