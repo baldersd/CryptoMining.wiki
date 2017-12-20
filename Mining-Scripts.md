@@ -100,7 +100,6 @@ inet_protocols = all
 Restart POSTFIX:  systemctl restart postfix
 </pre>
 
+<br/><br/>
 
-**Next** > [Mining Scripts](https://github.com/baldersd/CryptoMining/wiki/Mining-Scripts)
-
-< **Prev** [Mining Scripts](https://github.com/baldersd/CryptoMining/wiki/Mining-Scripts)
+< **Prev** [Build Scripts](https://github.com/baldersd/CryptoMining/wiki/Build-Scripts)
