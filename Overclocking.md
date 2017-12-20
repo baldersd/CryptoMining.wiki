@@ -15,4 +15,4 @@
 <img src="https://github.com/baldersd/CryptoMining/raw/master/Miner%20Scripts/nvidiasettings.png">
 
 <br/><br/>
-< **Prev** [Overclocking Script](https://github.com/baldersd/CryptoMining/wiki/Overclocking)
+< **Prev** [Mining Scripts](https://github.com/baldersd/CryptoMining/wiki/Mining-Scripts)
