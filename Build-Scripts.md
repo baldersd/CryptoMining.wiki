@@ -181,3 +181,7 @@ tmux — terminal multiplexer enables a number of terminals to be
  </pre>
 <h3>to install tmux:</h3>
 <p>sudo apt-get install tmux</p>
+
+**Next** > [Mining Scripts](https://github.com/baldersd/CryptoMining/wiki/Mining-Scripts)
+
+< **Prev** [Downloads](https://github.com/baldersd/CryptoMining/wiki/Downloads)
