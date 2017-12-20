@@ -1,10 +1,7 @@
 
 <h1># CryptoMining # Useful tools for Crypto Mining in Ubuntu</h1>
 https://github.com/baldersd/CryptoMining
-<h2>Description</h2>
-<p>Welcome to my mini portal providing some assistance to newcomers to mining with some guides and scripts to building a decent, stable, nicely overclocked rig and setting up your miner(s) with some fault tolerance to mine various crypto currencies 24/7 without suffering too much downtime and manual effort restoring things.  
-</p>
-<p>There are two main areas at the moment:</p>
+<h2>There are two main areas at the moment:</h2>
 <ul>
   <li>Build Scripts -- Everything from vanilla Ubuntu to fully working Nvidia Overclocked rig.</li>
   <li>Mining Scripts -- Health check scripts for 24/7 crash-resistant mining.</li>
