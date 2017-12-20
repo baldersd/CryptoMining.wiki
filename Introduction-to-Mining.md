@@ -1,6 +1,6 @@
 
 <h1># CryptoMining # Useful tools for Crypto Mining in Ubuntu</h1>
-[https://github.com/baldersd/CryptoMining](https://github.com/baldersd/CryptoMining)
+[https://github.com/baldersd/CryptoMining]
 
 <h2>There are two main sections to cover:</h2>
 <ul>
