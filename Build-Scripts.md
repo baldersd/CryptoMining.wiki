@@ -92,7 +92,7 @@ apt-get clean
 </pre>
 <h2>Step 4. Install NVIDIA CUDA binaries</h2>
 <p>https://developer.nvidia.com/cuda-downloads</p>
-<img src="cuda.png"/>
+<img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/cuda.png"/>
 <p><i>In this case I used 16.04 version</i></p>
 <pre>
 <strong>Installation Instructions:</strong>
