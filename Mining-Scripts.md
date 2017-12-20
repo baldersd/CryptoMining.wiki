@@ -19,9 +19,7 @@
 <li><strong>overclock.sh</strong> -- Example template for overclocking memory, core, power draw and controlling gpu fan speeds.</li>
 </ul>
 
-<pre>
-Also if anyone can see a better way of doing this or can see opportunities to improve these health check scripts please do shout me out (baldersd@hotmail.com).
-</pre>
+
 
 <h2>Crontab Jobs</h2>
 <ul>
@@ -92,7 +90,9 @@ inet_protocols = all
 Restart POSTFIX:  systemctl restart postfix
 </pre>
 
-<br/><br/>
+<br/><pre>
+Also if anyone can see a better way of doing this or can see opportunities to improve these health check scripts please do shout me out (baldersd@hotmail.com).
+</pre><br/>
 
 **Next** > [Overclocking Script](https://github.com/baldersd/CryptoMining/wiki/Overclocking)
 < **Prev** [Build Scripts](https://github.com/baldersd/CryptoMining/wiki/Build-Scripts)
