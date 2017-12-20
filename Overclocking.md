@@ -13,3 +13,6 @@
 </ul>
 <img src="https://github.com/baldersd/CryptoMining/raw/master/Miner%20Scripts/ewbfzecrig1.png">
 <img src="https://github.com/baldersd/CryptoMining/raw/master/Miner%20Scripts/nvidiasettings.png">
+
+<br/><br/>
+< **Prev** [Overclocking Script](https://github.com/baldersd/CryptoMining/wiki/Overclocking)
