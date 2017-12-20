@@ -20,6 +20,7 @@ add-apt-repository -y "ppa:graphics-drivers/ppa"
 After running this (may need to reboot) you should see the latest driver is detected in the DRIVERS applet.
 Should look something like this screenshot:
 </p>
+![1](https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/drivers.PNG)
 <img src="https://github.com/baldersd/CryptoMining/tree/master/Build%20Scripts/drivers.PNG"/>
 <p>Switch to this one, hit "APPLY CHANGES" and reboot again.</p>
 <pre>
