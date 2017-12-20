@@ -24,5 +24,5 @@ https://github.com/baldersd/CryptoMining
 
 **Next** > [ Recent updates ](https://github.com/baldersd/CryptoMining/wiki/Recent-Updates)
 
-< **Prev** [ Home ] (https://github.com/baldersd/CryptoMining/wiki)
+< **Prev** [Home](https://github.com/baldersd/CryptoMining/wiki)
 
