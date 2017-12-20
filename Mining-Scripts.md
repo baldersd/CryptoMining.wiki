@@ -13,6 +13,12 @@
   ** the startmining.sh file polls for the miner process so will autorestart it if it is terminated by the health checker.
 </p>
 
+<h2>Overclocking script</h2>
+<p>Add to your application startup list so this auto-configures on boot.</p>
+<ul>
+<li><strong>overclock.sh</strong> -- Example template for overclocking memory, core, power draw and controlling gpu fan speeds.</li>
+</ul>
+
 <pre>
 Also if anyone can see a better way of doing this or can see opportunities to improve these health check scripts please do shout me out (baldersd@hotmail.com).
 </pre>
