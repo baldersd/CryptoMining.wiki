@@ -1,5 +1,5 @@
 <h2>Usage/Download</h2>
-You can clone the files using git clone to a folder on your system. 
+You can clone the files using git clone to a folder on your system. <br/>
 
 This will download all the build, overclocking and health-checking scripts which you are free to adapt and deploy at will.
 <br/><br/>
