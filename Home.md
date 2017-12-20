@@ -8,5 +8,3 @@ After many hours spent customising Ubuntu environments, finding stable builds, t
 
 <hr/>
 Next > [Introduction to Mining](https://github.com/baldersd/CryptoMining/wiki/Introduction-to-Mining)
-
-<hr/>
