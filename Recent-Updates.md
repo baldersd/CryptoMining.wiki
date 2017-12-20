@@ -15,3 +15,6 @@ git clone https://github.com/baldersd/CryptoMining.git minertools
 cd minertools
 </pre>
 
+**Next** > [Build Scripts](https://github.com/baldersd/CryptoMining/wiki/Build-Scripts)
+
+< **Prev** [Introduction to Mining](https://github.com/baldersd/CryptoMining/wiki/Introduction-to-Mining)
