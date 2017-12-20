@@ -27,7 +27,7 @@ To install a specific version this should also work "sudo apt-get install nvidia
 </pre>
 <h2>Step 2. Open NVIDIA-SETTINGS applet and review</h2>
 
-<img src="https://github.com/baldersd/CryptoMining/tree/master/Build Scripts/SXWSCI~J.PNG"/>
+<img src="https://github.com/baldersd/CryptoMining/raw/master/Build%20Scripts/SXWSCI~J.PNG"/>
 
 <pre>
 You want to make sure all your cards are detected this will show quickly. 
