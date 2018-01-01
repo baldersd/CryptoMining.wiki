@@ -8,6 +8,6 @@ After many hours spent customising Ubuntu environments, finding stable builds, t
 
 I have also created health-checking scripts to assist with setting up your miner(s) with some fault tolerance to mine various crypto-currencies 24/7 without suffering too much downtime.
 
-Next > [Introduction to Mining](https://github.com/baldersd/CryptoMining/wiki/Introduction-to-Mining)
+Next > [Introduction to Mining](https://github.com/baldersd/CryptoMining/wiki/2.-Introduction-to-Mining)
 
 ![Common Crypto Currencies](https://github.com/baldersd/CryptoMining/raw/master/logo.png)
